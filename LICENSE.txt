@@ -1,0 +1,91 @@
+SALVO — LICENSE AGREEMENT
+
+Copyright (c) 2026 Mirko Mancini. All rights reserved.
+
+Salvo is free software in the sense of "free of charge" (freeware). It is not
+open source. By installing or using Salvo you agree to the terms below.
+
+
+1. WHAT YOU MAY DO
+
+You may download, install and use Salvo free of charge, for personal or
+professional purposes, on any number of computers you own or control.
+
+
+2. WHAT YOU MAY NOT DO
+
+Without prior written permission from the author, you may not:
+
+  a) sell, rent, lease, sublicense or otherwise charge for Salvo, alone or
+     bundled with other products or services;
+  b) redistribute Salvo, for example by uploading it to other websites,
+     download portals, app stores or file-sharing services;
+  c) modify, translate, decompile, disassemble or reverse engineer Salvo,
+     except to the extent that applicable law expressly permits it;
+  d) remove or alter any copyright notice, license text or the reference to
+     the official website;
+  e) use the name "Salvo", its icon, its mascot or other artwork in a way that
+     suggests a product or service is made or endorsed by the author.
+
+
+3. OFFICIAL SOURCE
+
+The only official sources of Salvo are:
+
+    https://github.com/MirkoMancini/salvo
+    https://mirkomancini.com
+
+Salvo is free. If you paid for it, you were scammed: please get the official
+version from the pages above and let the author know where you found the
+paid copy.
+
+
+4. THIRD-PARTY COMPONENTS
+
+Salvo includes third-party software, such as yt-dlp, FFmpeg and Deno, each
+distributed under its own license. Those components are listed, with their
+license texts, in THIRD_PARTY_LICENSES.txt. Nothing in this agreement limits
+the rights those licenses give you over those components.
+
+
+5. YOUR RESPONSIBILITY
+
+Salvo is a tool. You are solely responsible for what you download with it.
+Only save content you have the right to save, and respect the terms of service
+of the websites you use and the laws of your country, including copyright law.
+
+
+6. DONATIONS
+
+Donations are voluntary and appreciated. A donation does not buy a license,
+support, updates or any other service.
+
+
+7. NO WARRANTY
+
+Salvo is provided "as is", without warranty of any kind, express or implied,
+including but not limited to the warranties of merchantability, fitness for a
+particular purpose and non-infringement. Websites change often; Salvo may stop
+working with some of them at any time.
+
+
+8. LIMITATION OF LIABILITY
+
+To the maximum extent permitted by applicable law, the author shall not be
+liable for any damages arising from the use of, or inability to use, Salvo,
+including loss of data or files.
+
+
+9. TERMINATION
+
+This license ends automatically if you break any of its terms. You must then
+stop using Salvo and delete all copies.
+
+
+10. GOVERNING LAW
+
+This agreement is governed by the laws of Italy, without prejudice to any
+mandatory consumer protection rules of your country of residence.
+
+
+Contact: mikroapps@mirkomancini.com
